@@ -21,7 +21,8 @@
 
 
 I'm building **[StudySync](https://studysync.nl)**: it reads your course in Moodle or Canvas and turns
-it into flashcards, quizzes and cheatsheets, week by week. It is pre-launch.
+it into flashcards, quizzes and cheatsheets, week by week. It is in private beta, with the Android app
+on Google Play, and no school pays for it yet.
 
 I specialize in agent pipelines and orchestration: getting AI coding agents to build, review and ship real software, and knowing when their output can be trusted.
 
@@ -50,7 +51,7 @@ Every README says what was run and what was not, so you can tell what is verifie
 
 The product I'm building. A student connects Moodle or Canvas once, and every week of the course
 becomes a short path of practice: flashcards with spaced repetition, a quiz, a cheatsheet, and a
-class quiz on the big screen. Pre-launch, so no customers yet. The source is private; the
+class quiz on the big screen. In private beta, so no customers yet. The source is private; the
 **[explainer with screenshots of the current app](https://github.com/DevCrazyCube/studysync-showcase)** is public.
 <br></br>
 
@@ -66,25 +67,27 @@ class quiz on the big screen. Pre-launch, so no customers yet. The source is pri
 player gets a made-up name and character. The picture shows the new Live design, which I'm building now.
 <br></br>
 
-## Claude skills
+## Agent skills
 
-Seven small skills for Claude Code. Each is one folder: the instructions, a script for the part a
-machine can check, and tests for that script.
+My skills for coding agents live in one repository, **[agent-skills](https://github.com/DevCrazyCube/agent-skills)**:
+19 skills that Claude Code, Codex and Gemini CLI read before they work. Each is one folder; some carry a script
+for the part a machine can check, and tests for that script. Seven of them:
 
 ```bash
-# install one: clone it into your skills folder
-git clone https://github.com/DevCrazyCube/claude-skill-cold-read ~/.claude/skills/cold-read
+# install one: copy its folder into your skills folder
+git clone https://github.com/DevCrazyCube/agent-skills
+cp -r agent-skills/cold-read ~/.claude/skills/
 ```
 
 | Skill | Use it when | Checked by |
 | --- | --- | --- |
-| **[cold-read](https://github.com/DevCrazyCube/claude-skill-cold-read)** | You wrote a README, pitch or brief and can no longer read it as a stranger. A fresh agent gets only what the audience gets and says what it understood | Two example reads in the repo |
-| **[evidence-first-research](https://github.com/DevCrazyCube/claude-skill-evidence-first-research)** | A research log must not turn guesses into findings. Every claim carries a label: measured, sourced or assumed | A linter, 28 tests |
-| **[agent-progress-log](https://github.com/DevCrazyCube/claude-skill-agent-progress-log)** | Several agents and people work in one repo and the progress file keeps getting overwritten. One fragment per piece of work, one generated log | 9 tests |
-| **[film-ear-eye](https://github.com/DevCrazyCube/claude-skill-film-ear-eye)** | A film is "done" and nobody measured it. Loudness and silences; cuts, camera speed and holds | A self-test on a generated film, 17 checks |
-| **[art-director-round](https://github.com/DevCrazyCube/claude-skill-art-director-round)** | The numbers pass and it still looks unfinished. A separate critic judges stills of every shot, full size and phone width | 11 tests, one example round |
-| **[short-reel-method](https://github.com/DevCrazyCube/claude-skill-short-reel-method)** | A short comedy reel needs a point. One truth, one turn, and a one-line pitch that is checked before anything is drawn | 25 tests |
-| **[comfyui-job-pipeline](https://github.com/DevCrazyCube/claude-skill-comfyui-job-pipeline)** | A frontend talks to ComfyUI node ids directly. This puts ComfyUI behind one boundary | 51 tests against a mock server, not against ComfyUI |
+| **[cold-read](https://github.com/DevCrazyCube/agent-skills/tree/main/cold-read)** | You wrote a README, pitch or brief and can no longer read it as a stranger. A fresh agent gets only what the audience gets and says what it understood | Two example reads in the repo |
+| **[evidence-first-research](https://github.com/DevCrazyCube/agent-skills/tree/main/evidence-first-research)** | A research log must not turn guesses into findings. Every claim carries a label: measured, sourced or assumed | A linter, 28 tests |
+| **[agent-progress-log](https://github.com/DevCrazyCube/agent-skills/tree/main/agent-progress-log)** | Several agents and people work in one repo and the progress file keeps getting overwritten. One fragment per piece of work, one generated log | 9 tests |
+| **[film-ear-eye](https://github.com/DevCrazyCube/agent-skills/tree/main/film-ear-eye)** | A film is "done" and nobody measured it. Loudness and silences; cuts, camera speed and holds | A self-test on a generated film, 17 checks |
+| **[art-director-round](https://github.com/DevCrazyCube/agent-skills/tree/main/art-director-round)** | The numbers pass and it still looks unfinished. A separate critic judges stills of every shot, full size and phone width | 11 tests, one example round |
+| **[short-reel-method](https://github.com/DevCrazyCube/agent-skills/tree/main/short-reel-method)** | A short comedy reel needs a point. One truth, one turn, and a one-line pitch that is checked before anything is drawn | 25 tests |
+| **[comfyui-job-pipeline](https://github.com/DevCrazyCube/agent-skills/tree/main/comfyui-job-pipeline)** | A frontend talks to ComfyUI node ids directly. This puts ComfyUI behind one boundary | 51 tests against a mock server, not against ComfyUI |
 <br></br>
 
 ## Projects
@@ -107,8 +110,8 @@ git clone https://github.com/DevCrazyCube/claude-skill-cold-read ~/.claude/skill
     <td width="50%">
       <a href="https://github.com/DevCrazyCube/piper"><img src="assets/piper.png" alt="The Piper pipeline dashboard"></a>
       <br><b><a href="https://github.com/DevCrazyCube/piper">piper</a></b><br>
-      A data pipeline with encryption and audit built in. A four-person school project; the
-      security pillar is my part. The picture shows two public test datasets.
+      A data pipeline with encryption and audit built in. A four-person school project; in this
+      repository I built the security pillar and the dashboard, front end and back end. The picture shows two public test datasets.
     </td>
     <td width="50%">
       <a href="https://github.com/DevCrazyCube/dynamic-sokoban-pathfinding"><img src="assets/sokoban-level-2.svg" alt="An animated Sokoban solution of 69 moves"></a>
