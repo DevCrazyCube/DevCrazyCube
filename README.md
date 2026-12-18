@@ -39,7 +39,7 @@ it ships. I can also write and debug code by hand; I'm slower that way.
 <a href="https://github.com/DevCrazyCube/studysync-showcase">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/studysync-dark.webp">
-    <img src="assets/studysync-light.webp" width="100%" alt="Four StudySync screens on a phone: a week's path with the Meaning step opened and Start, +16 XP; a question, What is sampling bias?, answered wrong, with the right answer marked and Not yet; a flashcard turned to its answer with Again and Got it; and a week chest waiting to be tapped open">
+    <img src="assets/studysync-light.webp" width="100%" alt="Four StudySync recordings on a phone, playing side by side: scrolling a week's path of steps up to the crown; flashcards turned to their answers with Again and Got it; a chest tapped open into diamonds and a wall decoration; and the end of a session, with the score, XP, the daily goal and the streak">
   </picture>
 </a>
 
@@ -47,19 +47,19 @@ Your course in Moodle or Canvas, turned into practice, week by week: a path of s
 back when you are about to forget them, a Week check, and Live, a quiz the whole class plays on the big screen.
 I founded it and do product, design and sales. It's in private beta, with the Android app on Google Play, and no
 school pays for it yet. The code is private; the **[showcase](https://github.com/DevCrazyCube/studysync-showcase)**
-explains how it works, with more pictures. The screens above are today's app in its demo mode, on made-up courses.
+explains how it works, with more pictures. The recordings above are today's app in its demo mode, on made-up courses.
 
 ### [SI](https://github.com/DevCrazyCube/super-intelligence)
 
 <a href="https://github.com/DevCrazyCube/super-intelligence">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/si-dark.webp">
-    <img src="assets/si-light.webp" width="100%" alt="The SI tab: the sidebar lists the sessions, with one marked as waiting on you; on the page SI, a glossy violet ball with a ring of particles, answers What needs me? from the sessions' terminals and transcripts">
+    <img src="assets/si-light.webp" width="100%" alt="A recording of SI: a coding agent's session read as a chat while it plans and adds a dark mode to a settings page, then its changes as a diff, then a second agent at work in another project">
   </picture>
 </a>
 
-One window for all my coding agents, and one agent that keeps an eye on the rest. Claude Code, Codex and Gemini CLI
-run side by side, read as a chat or used as the real terminal; when one of them stops to ask, its options become
+One window for all my coding agents, and one agent that keeps an eye on the rest. Claude Code, Codex and any other
+CLI run side by side, read as a chat or used as the real terminal; when one of them stops to ask, its options become
 buttons. SI itself is Claude Code with a view of every session: ask it *What needs me?* Open source (MIT), for Linux.
 My part: the idea, the product and the direction.
 
