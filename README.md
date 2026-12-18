@@ -29,8 +29,8 @@ it ships. I can also write and debug code by hand; I'm slower that way.
   that way.
 - **A mistake happens once.** An agent forgets everything when its session ends, so a fix goes into a skill that
   every agent reads, the same day.
-- **Agents check agents, then me.** Before I see anything, another agent has tried to break it. Codex audits what
-  Claude builds; then I judge.
+- **Agents check agents, then me.** Before I see anything, other agents have gone over it a couple of times, with
+  Claude Mythos for a deeper security pass; then I judge. Which model it is matters less than the setup around it.
 
 ## Projects
 
