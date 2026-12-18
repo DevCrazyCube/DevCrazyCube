@@ -4,7 +4,7 @@ few punctuation marks) as an SVG path, its advance, and the font's kerning betwe
 usage: python3 tools/fonts/make_glyphs.py
 
 Run it by hand, only when a font file here changes. It needs fontTools (pip install fonttools);
-the card and banner scripts that read nunito.json need only the standard library.
+the stats card script that reads nunito.json needs only the standard library.
 
 Why paths and not an embedded font: GitHub shows the SVGs through <img>, where a font has to
 travel inside the file. Paths need no font loading at all, so every viewer draws the same letters.

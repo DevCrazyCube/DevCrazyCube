@@ -1,104 +1,78 @@
+<a href="https://devcrazycube.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-black.webp">
+    <img src="assets/portfolio-white.webp" width="100%" alt="The top of my portfolio: Joyren Terken in large white letters on a flowing pink, violet and blue paint, under a year of GitHub contributions and the line Web developer. I build software by directing AI agents.">
+  </picture>
+</a>
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="Lines of code, commits, public repos, followers and stars of this account's public repos, with the share of each language, recounted every week">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Joyren Terken. I build by directing AI coding agents, and I check what they make. Beside the words, my StudySync character holds up a magnifying glass.">
-</picture>
-
-<br></br>
-<p>
-  <a href="https://studysync.nl"><b>studysync.nl</b></a> ·
+<p align="center">
+  <a href="https://devcrazycube.github.io"><b>Portfolio</b></a> ·
+  <a href="https://devcrazycube.github.io/a/Joyren-Terken-CV.pdf">CV (PDF)</a> ·
   <a href="https://www.linkedin.com/in/joyren-terken-0bb02429a">LinkedIn</a> ·
-  <a href="https://www.instagram.com/dev.joyren">@dev.joyren</a> ·
-  <a href="https://www.instagram.com/studysyncnl">@studysyncnl</a>
+  <a href="https://www.instagram.com/dev.joyren">Instagram</a>
 </p>
-<br></br>
 
+I'm Joyren, a web developer from Kerkrade in the Netherlands, and I build software by directing AI coding agents.
+I decide what gets built and write the brief and the rules for my agents. They write most of the code. Other agents
+and automated tests check it, I read some of the smaller changes myself, and I test every result in the app before
+it ships. I can also write and debug code by hand; I'm slower that way.
 
-I'm building **[StudySync](https://studysync.nl)**: it reads your course in Moodle or Canvas and turns
-it into flashcards, quizzes and cheatsheets, week by week. It is in private beta, with the Android app
-on Google Play, and no school pays for it yet.
+> **Open for work.** Full time, on site in Limburg or remote. I'm looking for a job where building with AI agents
+> is the work, and a junior role is fine. More on my [portfolio](https://devcrazycube.github.io).
 
-I specialize in agent pipelines and orchestration: getting AI coding agents to build, review and ship real software, and knowing when their output can be trusted.
+## How I work with agents
 
-Almost everything here was built by directing AI coding agents, mostly [Claude Code](https://claude.com/claude-code).
-I don't hand-write most of the code anymore. My part is the direction and the checking:
+- **Free to act, with a hard stop.** Research, picks and fixes the agents decide themselves. They stop and ask
+  before anything that costs money, pushes code, deploys, deletes or keeps running.
+- **Prototype first.** Nothing visual goes straight into a product: an agent builds a prototype with real data,
+  checks it and shows me, and only my OK puts it in the app. My portfolio went through more than thirty versions
+  that way.
+- **A mistake happens once.** An agent forgets everything when its session ends, so a fix goes into a skill that
+  every agent reads, the same day.
+- **Agents check agents, then me.** Before I see anything, another agent has tried to break it. Codex audits what
+  Claude builds; then I judge.
 
-- **Orchestration:** splitting work across parallel agents in separate worktrees, with one job per agent and a clear brief for each.
-- **Review pipelines:** multi-agent audits and critique rounds , where separate agents verify findings before anything is changed.
-- **Guardrails:** project rules, skills and memory files that agents read before they work, plus tests that fail when a rule is broken, such as an untrue marketing claim or a leaked answer key.
-- **Long-running jobs:** render and build pipelines on rented GPUs that resume after a failure, shut themselves down and log their cost.
-- **Verification:** type checks, tests and my own eyes on the result before it ships.
+## Projects
 
-Every README says what was run and what was not, so you can tell what is verified from what is only built.
-
-<br></br>
-
-## StudySync
+### [StudySync](https://github.com/DevCrazyCube/studysync-showcase)
 
 <a href="https://github.com/DevCrazyCube/studysync-showcase">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/studysync-dark.png">
-    <img src="assets/studysync-light.png" width="100%" alt="Four StudySync screens on a phone: a week's path, a missed answer with the right one shown, a flashcard and an opened chest">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/studysync-dark.webp">
+    <img src="assets/studysync-light.webp" width="100%" alt="Four StudySync screens on a phone: a week's path with the Meaning step opened and Start, +16 XP; a question, What is sampling bias?, answered wrong, with the right answer marked and Not yet; a flashcard turned to its answer with Again and Got it; and a week chest waiting to be tapped open">
   </picture>
 </a>
-<br></br>
 
-The product I'm building. A student connects Moodle or Canvas once, and every week of the course
-becomes a short path of practice: flashcards with spaced repetition, a quiz, a cheatsheet, and a
-class quiz on the big screen. In private beta, so no customers yet. The source is private; the
-**[explainer with screenshots of the current app](https://github.com/DevCrazyCube/studysync-showcase)** is public.
-<br></br>
+Your course in Moodle or Canvas, turned into practice, week by week: a path of short steps, flashcards that come
+back when you are about to forget them, a Week check, and Live, a quiz the whole class plays on the big screen.
+I founded it and do product, design and sales. It's in private beta, with the Android app on Google Play, and no
+school pays for it yet. The code is private; the **[showcase](https://github.com/DevCrazyCube/studysync-showcase)**
+explains how it works, with more pictures. The screens above are today's app in its demo mode, on made-up courses.
 
-<a href="https://github.com/DevCrazyCube/studysync-showcase#live-for-the-whole-class">
+### [SI](https://github.com/DevCrazyCube/super-intelligence)
+
+<a href="https://github.com/DevCrazyCube/super-intelligence">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/studysync-live-dark.png">
-    <img src="assets/studysync-live-light.png" width="100%" alt="StudySync Live: the class quiz lobby on the big screen with a join code and the players as characters, and two phones: You are Steady Heron, and Correct, plus 846">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/si-dark.webp">
+    <img src="assets/si-light.webp" width="100%" alt="The SI tab: the sidebar lists the sessions, with one marked as waiting on you; on the page SI, a glossy violet ball with a ring of particles, answers What needs me? from the sessions' terminals and transcripts">
   </picture>
 </a>
-<br></br>
 
-**Live**, the class quiz: the teacher's screen shows the question, phones are the buzzers, and every
-player gets a made-up name and character. The picture shows the new Live design, which I'm building now.
-<br></br>
+One window for all my coding agents, and one agent that keeps an eye on the rest. Claude Code, Codex and Gemini CLI
+run side by side, read as a chat or used as the real terminal; when one of them stops to ask, its options become
+buttons. SI itself is Claude Code with a view of every session: ask it *What needs me?* Open source (MIT), for Linux.
+My part: the idea, the product and the direction.
 
-## Agent skills
-
-My skills for coding agents live in one repository, **[agent-skills](https://github.com/DevCrazyCube/agent-skills)**:
-19 skills that Claude Code, Codex and Gemini CLI read before they work. Each is one folder; some carry a script
-for the part a machine can check, and tests for that script. Seven of them:
-
-```bash
-# install one: copy its folder into your skills folder
-git clone https://github.com/DevCrazyCube/agent-skills
-cp -r agent-skills/cold-read ~/.claude/skills/
-```
-
-| Skill | Use it when | Checked by |
-| --- | --- | --- |
-| **[cold-read](https://github.com/DevCrazyCube/agent-skills/tree/main/cold-read)** | You wrote a README, pitch or brief and can no longer read it as a stranger. A fresh agent gets only what the audience gets and says what it understood | Two example reads in the repo |
-| **[evidence-first-research](https://github.com/DevCrazyCube/agent-skills/tree/main/evidence-first-research)** | A research log must not turn guesses into findings. Every claim carries a label: measured, sourced or assumed | A linter, 28 tests |
-| **[agent-progress-log](https://github.com/DevCrazyCube/agent-skills/tree/main/agent-progress-log)** | Several agents and people work in one repo and the progress file keeps getting overwritten. One fragment per piece of work, one generated log | 9 tests |
-| **[film-ear-eye](https://github.com/DevCrazyCube/agent-skills/tree/main/film-ear-eye)** | A film is "done" and nobody measured it. Loudness and silences; cuts, camera speed and holds | A self-test on a generated film, 17 checks |
-| **[art-director-round](https://github.com/DevCrazyCube/agent-skills/tree/main/art-director-round)** | The numbers pass and it still looks unfinished. A separate critic judges stills of every shot, full size and phone width | 11 tests, one example round |
-| **[short-reel-method](https://github.com/DevCrazyCube/agent-skills/tree/main/short-reel-method)** | A short comedy reel needs a point. One truth, one turn, and a one-line pitch that is checked before anything is drawn | 25 tests |
-| **[comfyui-job-pipeline](https://github.com/DevCrazyCube/agent-skills/tree/main/comfyui-job-pipeline)** | A frontend talks to ComfyUI node ids directly. This puts ComfyUI behind one boundary | 51 tests against a mock server, not against ComfyUI |
-<br></br>
-
-## Projects
+### More
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/DevCrazyCube/mc-trend-analysis"><img src="assets/mc-trend-analysis.png" alt="The mc-trend-analysis operator dashboard"></a>
-      <br><b><a href="https://github.com/DevCrazyCube/mc-trend-analysis">mc-trend-analysis</a></b><br>
-      Links new token launches to news and search narratives and scores potential against risk.
-      It does not trade. The picture shows the key-free demo on made-up data.
+      <a href="https://github.com/DevCrazyCube/piper"><img src="assets/piper.png" alt="The Piper pipeline dashboard: rows ingested, pipeline runs, a control at every stage from ingest to delete, recent runs and ingest health"></a>
+      <br><b><a href="https://github.com/DevCrazyCube/piper">piper</a></b><br>
+      Learning and wellness data, cleaned and pseudonymised before anyone can analyse it. A school project with
+      four students at Zuyd: my three teammates focused on research, and I built the data pipeline, the dashboard
+      and the security. Python, FastAPI, PostgreSQL, React.
     </td>
     <td width="50%">
       <a href="https://github.com/DevCrazyCube/VitalMap"><img src="assets/vitalmap.png" alt="VitalMap: a world map coloured by births in the year 2000"></a>
@@ -108,21 +82,50 @@ cp -r agent-skills/cold-read ~/.claude/skills/
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/DevCrazyCube/piper"><img src="assets/piper.png" alt="The Piper pipeline dashboard"></a>
-      <br><b><a href="https://github.com/DevCrazyCube/piper">piper</a></b><br>
-      A data pipeline with encryption and audit built in. A four-person school project; in this
-      repository I built the security pillar and the dashboard, front end and back end. The picture shows two public test datasets.
+      <a href="https://github.com/DevCrazyCube/mc-trend-analysis"><img src="assets/mc-trend-analysis.png" alt="The mc-trend-analysis operator dashboard"></a>
+      <br><b><a href="https://github.com/DevCrazyCube/mc-trend-analysis">mc-trend-analysis</a></b><br>
+      Links new token launches to news and search narratives and scores potential against risk. It does not
+      trade. The picture shows the key-free demo on made-up data.
     </td>
     <td width="50%">
       <a href="https://github.com/DevCrazyCube/dynamic-sokoban-pathfinding"><img src="assets/sokoban-level-2.svg" alt="An animated Sokoban solution of 69 moves"></a>
       <br><b><a href="https://github.com/DevCrazyCube/dynamic-sokoban-pathfinding">dynamic-sokoban-pathfinding</a></b><br>
-      A Sokoban solver in pure Python: BFS over moves, A* over pushes. The animation is the
-      solver's own SVG export.
+      A Sokoban solver in pure Python: BFS over moves, A* over pushes. The animation is the solver's own SVG
+      export.
     </td>
   </tr>
 </table>
 
 | Also | What it is |
 | --- | --- |
+| [devcrazycube.github.io](https://github.com/DevCrazyCube/devcrazycube.github.io) | The code of my portfolio: plain HTML, CSS and JavaScript with GSAP, a WebGL paint and a three.js pipe network, no build step |
 | [trading-research-lab](https://github.com/DevCrazyCube/trading-research-lab) | Evidence-first trading research: a measurement harness and forward paper tests. Not a trading bot, and nothing in it is shown to make money after costs |
 | [Flappybird-Reinforcement-learning](https://github.com/DevCrazyCube/Flappybird-Reinforcement-learning) | A PPO agent that learned Flappy Bird from five numbers. The game underneath is someone else's and is credited there |
+
+## Agent skills
+
+The instructions my agents read before they work live in one repository,
+**[agent-skills](https://github.com/DevCrazyCube/agent-skills)**, which Claude Code, Codex and Gemini CLI all read.
+The agents keep it up to date from my corrections, and a curator agent improves it every night. The ones I use for
+work:
+
+| Skill | Use it when |
+| --- | --- |
+| [skill-keeper](https://github.com/DevCrazyCube/agent-skills/tree/main/skill-keeper) | A task taught something repeatable, or a skill gave wrong advice: how every agent writes, fixes and retires skills |
+| [pick-up-work](https://github.com/DevCrazyCube/agent-skills/tree/main/pick-up-work) | One agent's usage ran out and another takes over: rebuild where the work stands before touching anything |
+| [agent-progress-log](https://github.com/DevCrazyCube/agent-skills/tree/main/agent-progress-log) | Several agents work in one repo and the progress file keeps getting overwritten. 9 tests |
+| [cold-read](https://github.com/DevCrazyCube/agent-skills/tree/main/cold-read) | A README, brief or prompt has to work for a stranger: a fresh agent reads only what the audience gets |
+| [evidence-first-research](https://github.com/DevCrazyCube/agent-skills/tree/main/evidence-first-research) | Research someone will act on: every claim labelled measured, sourced or assumed. A linter and 28 tests |
+| [research-rigor](https://github.com/DevCrazyCube/agent-skills/tree/main/research-rigor) | Testing whether something really works (a backtest, a model, an A/B test) without leakage or made-up costs |
+| [design-pass](https://github.com/DevCrazyCube/agent-skills/tree/main/design-pass) | Before any screen or page is designed: the process, the taste and the patterns I've rejected |
+| [design-principles](https://github.com/DevCrazyCube/agent-skills/tree/main/design-principles) | The craft with real numbers: hierarchy, type scale, contrast, spacing, component states, forms |
+| [web-motion-build](https://github.com/DevCrazyCube/agent-skills/tree/main/web-motion-build) | Animated web pages (WebGL, three.js, GSAP) that look right, run light and deploy as a real site |
+| [laptop-safe](https://github.com/DevCrazyCube/agent-skills/tree/main/laptop-safe) | Builds, tests and browsers on one laptop without running it out of memory |
+| [comfyui-job-pipeline](https://github.com/DevCrazyCube/agent-skills/tree/main/comfyui-job-pipeline) | A frontend talks to ComfyUI node ids directly; this puts ComfyUI behind one boundary. 51 tests against a mock server |
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="Lines of code, commits, public repos, followers and stars of this account's public repos, with the share of each language, recounted every week">
+</picture>
